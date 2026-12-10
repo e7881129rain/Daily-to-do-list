@@ -1,0 +1,5 @@
+id,title,category,due_date,repeat,remind_days,status,notes
+1,信用卡帳單繳費,繳費,2026-12-12,monthly,3,active,每月固定繳費
+2,YouTube Premium 續約,訂閱,2026-12-10,monthly,2,active,今日到期範例
+3,機車強制險續保,證照,2027-01-05,yearly,14,active,記得比價
+4,年度健康檢查,活動,2026-12-20,none,7,active,空腹8小時
